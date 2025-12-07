@@ -1,0 +1,7 @@
+python-telegram-bot==20.7
+sentence-transformers==5.0.1
+ollama==0.2.1
+numpy==1.26.4
+sqlite-utils==3.36
+torch==2.2.2
+requests==2.32.3
