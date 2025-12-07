@@ -8,9 +8,17 @@
 - Fast Telegram interface
 
 ### Run
-pip install -r requirements.txt
-python ingest.py
-python app.py
+To install python packages
+
+`pip install -r requirements.txt`
+
+To ingest data
+
+`python ingest.py`
+
+To run app
+
+`python app.py`
 
 ### Models
 - Embeddings: all-MiniLM-L6-v2
